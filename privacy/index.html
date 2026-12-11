@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>호수콕 개인정보처리방침</title>
+<style>
+  body { font-family: -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; line-height: 1.7; color: #222; }
+  header { border-bottom: 4px solid #FFC428; padding-bottom: 10px; margin-bottom: 20px; }
+  h1 { color: #0B7A55; font-size: 1.6em; margin: 0; }
+  h2 { color: #0B7A55; font-size: 1.15em; margin-top: 2em; }
+  .box { background: #F1F8F4; border-left: 4px solid #0B7A55; padding: 12px 16px; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .95em; }
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f4f4f4; }
+  .muted { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <h1>호수콕 개인정보처리방침</h1>
+  <div class="muted">시행일: 2026년 12월 11일</div>
+</header>
+
+<div class="box">
+  <strong>요약:</strong> 호수콕은 사진과 사진에서 읽은 호수를 <strong>휴대폰 안에서만</strong> 처리합니다.
+  사진·호수·검색 기록을 개발자의 서버로 보내지 않으며, 회원가입이나 광고 추적도 없습니다.
+</div>
+
+<h2>1. 앱이 다루는 정보</h2>
+<table>
+  <tr><th>정보</th><th>용도</th><th>저장 위치</th></tr>
+  <tr><td>휴대폰 카메라로 찍은 사진</td><td>사진 속 글자에서 호수(예: 1201호)를 읽고, 배송 사진을 앨범으로 정리</td><td>휴대폰 (사진은 원래 자리 또는 앱이 만든 앨범 폴더)</td></tr>
+  <tr><td>사진의 촬영 시각·위치(GPS) 정보</td><td>날짜별 검색, 촬영 장소 주소 표시, 같은 장소의 호수 추천</td><td>휴대폰 안 앱 전용 저장소</td></tr>
+  <tr><td>사진에서 읽은 글자와 호수·동 번호</td><td>호수 검색</td><td>휴대폰 안 앱 전용 저장소</td></tr>
+  <tr><td>앱 설정 (정리 시각 등)</td><td>앱 동작</td><td>휴대폰 안 앱 전용 저장소</td></tr>
+</table>
+<p>글자 읽기는 휴대폰 안에서 동작하는 Google ML Kit 글자 인식 기능으로 처리하며, 사진을 외부로 올리지 않습니다.</p>
+
+<h2>2. 휴대폰 밖으로 나가는 정보</h2>
+<p>아래 경우를 제외하면 앱이 정보를 외부로 보내지 않습니다.</p>
+<ul>
+  <li><strong>주소 변환:</strong> 사진의 위치 좌표를 주소(예: ○○아파트)로 바꾸기 위해, 휴대폰에 내장된 Android 위치 서비스(Google 제공)에 좌표만 전달합니다. 사진 자체나 호수는 전달하지 않습니다. 이 처리에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다.</li>
+  <li><strong>지도 열기:</strong> 사용자가 '지도' 버튼을 누를 때만, 해당 사진의 좌표를 사용자가 선택한 지도 앱(네이버 지도, 카카오맵 등)에 넘겨줍니다.</li>
+  <li><strong>공유:</strong> 사용자가 '공유' 버튼을 눌러 직접 고른 앱(문자, 카카오톡 등)으로만 사진이 전송됩니다.</li>
+  <li><strong>오류 기록 보내기:</strong> 사용자가 직접 누를 때만 오류 내용(휴대폰 기종, Android 버전, 앱 버전, 오류 위치)을 사용자가 고른 앱으로 보냅니다. 이 기록에는 호수와 주소가 들어가지 않습니다.</li>
+</ul>
+<p>개발자는 이 정보들을 받거나 보관하지 않습니다.</p>
+
+<h2>3. 요청하는 권한</h2>
+<table>
+  <tr><th>권한</th><th>이유</th></tr>
+  <tr><td>사진 접근</td><td>새로 찍은 배송 사진에서 호수를 읽고 검색하기 위해</td></tr>
+  <tr><td>사진 위치 정보 접근</td><td>사진에 기록된 촬영 위치로 주소·지도·같은 장소 호수를 보여 주기 위해</td></tr>
+  <tr><td>알림</td><td>화면이 꺼져 있어도 호수 읽기·사진 정리가 멈추지 않도록 진행 상황을 알림으로 표시하기 위해</td></tr>
+  <tr><td>사진 수정 확인</td><td>배송 사진을 '택배' 앨범으로 옮길 때 사용자가 확인한 사진만 옮기기 위해</td></tr>
+</table>
+<p>권한은 휴대폰 설정에서 언제든 끌 수 있습니다. 끄면 해당 기능만 동작하지 않습니다.</p>
+
+<h2>4. 보관 기간과 삭제</h2>
+<ul>
+  <li>앱이 만든 기록(읽은 호수, 주소 등)은 앱을 지우면 함께 삭제됩니다. 휴대폰 설정 → 애플리케이션 → 호수콕 → 저장공간 → 데이터 삭제로도 지울 수 있습니다.</li>
+  <li>사진에서 지운 사진은 다음 확인 때 앱 기록에서도 지워집니다.</li>
+  <li>사진 파일 자체는 앱을 지워도 휴대폰에 그대로 남습니다.</li>
+</ul>
+
+<h2>5. 제3자 제공·광고</h2>
+<p>개인정보를 판매하거나 제3자에게 제공하지 않으며, 광고나 사용자 추적 기능이 없습니다.</p>
+
+<h2>6. 아동</h2>
+<p>이 앱은 배송 업무용이며 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:houskok996@gmail.com"><strong>houskok996@gmail.com</strong></a></p>
+
+<h2>8. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
+</body>
+</html>
